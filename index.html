@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foodie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Foodie</a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#app">App</a></li>
+        </ul>
+      </nav>
+      <div class="auth-buttons">
+        <a href="#" class="btn btn-outline">Login</a>
+        <a href="#" class="btn btn-red">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Delicious food, delivered to you</h1>
+        <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Discover the best food in your city with Foodie!</p>
+        <a href="#" class="btn btn-red">Order Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?cs=srgb&dl=food-dinner-lunch-461198.jpg&fm=jpg" alt="Delicious food" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Bar -->
+  <section class="search-bar" aria-label="Search by location and category">
+    <div class="container search-inner">
+      <input type="text" placeholder="Enter your location" aria-label="Enter your location">
+      <select aria-label="Choose category">
+        <option>All Categories</option>
+        <option>Pizza</option>
+        <option>Burgers</option>
+        <option>Sushi</option>
+        <option>Indian</option>
+        <option>Chinese</option>
+        <option>Desserts</option>
+      </select>
+      <button class="btn btn-red" type="button">Search</button>
+    </div>
+  </section>
+
+  <!-- Browse by Category -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <h2 class="section-title">Browse by Category</h2>
+      <div class="category-grid">
+        <div class="category-card"><div class="category-icon">🍕</div><p>Pizza</p></div>
+        <div class="category-card"><div class="category-icon">🍔</div><p>Burgers</p></div>
+        <div class="category-card"><div class="category-icon">🍣</div><p>Sushi</p></div>
+        <div class="category-card"><div class="category-icon">🍛</div><p>Indian</p></div>
+        <div class="category-card"><div class="category-icon">🥡</div><p>Chinese</p></div>
+        <div class="category-card"><div class="category-icon">🍰</div><p>Desserts</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Restaurants -->
+  <section class="featured" id="restaurants">
+    <div class="container">
+      <h2 class="section-title">Featured Restaurants</h2>
+      <div class="featured-grid">
+        <article class="featured-card">
+          <img src="https://images5.alphacoders.com/381/381504.jpg" alt="Pizza Palace" class="featured-image">
+          <div class="featured-info">
+            <h3 class="featured-name">Pizza Palace</h3>
+            <p class="featured-meta">Pizza, Italian</p>
+            <div class="rating">★ 4.8</div>
+          </div>
+        </article>
+        <article class="featured-card">
+          <img src="https://i.pinimg.com/1200x/44/a7/47/44a7470857eae54b03d080b1a5ea2b63.jpg" alt="Burger Hub" class="featured-image">
+          <div class="featured-info">
+            <h3 class="featured-name">Burger Hub</h3>
+            <p class="featured-meta">Burgers, Fast Food</p>
+            <div class="rating">★ 4.6</div>
+          </div>
+        </article>
+        <article class="featured-card">
+          <img src="https://i.pinimg.com/736x/b4/b9/c6/b4b9c6e74f58bddc08e10d0f9e569925.jpg" alt="Sushi World" class="featured-image">
+          <div class="featured-info">
+            <h3 class="featured-name">Sushi World</h3>
+            <p class="featured-meta">Sushi, Japanese</p>
+            <div class="rating">★ 4.7</div>
+          </div>
+        </article>
+        <article class="featured-card">
+          <img src="https://i.pinimg.com/736x/94/f5/b4/94f5b48f11bd49642b9d7bf329028198.jpg" alt="Spice Route" class="featured-image">
+          <div class="featured-info">
+            <h3 class="featured-name">Spice Route</h3>
+            <p class="featured-meta">Indian, Curry</p>
+            <div class="rating">★ 4.5</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Offers -->
+  <section class="promo" id="offers">
+    <div class="container">
+      <h2 class="section-title">Promo Offers</h2>
+      <div class="promo-grid">
+        <div class="promo-card">🎉 Get 30% OFF on your first order!</div>
+        <div class="promo-card">🚚 Free delivery on orders above $20</div>
+        <div class="promo-card">🍔 Buy 1 Get 1 Free on Burgers every Friday</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <img src="https://i.pinimg.com/originals/3b/d7/a7/3bd7a70ffc3a1e4779c44fc6125b42c4.jpg" alt="Sarah M." class="testimonial-photo">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Foodie makes ordering food so easy and quick! The delivery is always on time and the food is hot."</p>
+          <p class="testimonial-name">Sarah M.</p>
+        </div>
+        <div class="testimonial-card">
+          <img src="https://i.pinimg.com/736x/60/5b/9b/605b9b86a82dd0147ed8aa612381326f.jpg" alt="James L." class="testimonial-photo">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Great selection of restaurants and amazing offers. Highly recommend to all food lovers!"</p>
+          <p class="testimonial-name">James L.</p>
+        </div>
+        <div class="testimonial-card">
+          <img src="https://i.pinimg.com/1200x/e3/a6/b0/e3a6b04a40608e8ea027583f3ca6cae1.jpg" alt="Priya S." class="testimonial-photo">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"The app is super user-friendly and the customer support is fantastic. Love Foodie!"</p>
+          <p class="testimonial-name">Priya S.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Promotion -->
+  <section class="app-promo" id="app">
+    <div class="container app-inner">
+      <div class="app-icon" aria-hidden="true">📱</div>
+      <h2 class="section-title">Get the Foodie App</h2>
+      <p class="app-text">Order food on the go! Download our app for the best experience and exclusive app-only deals.</p>
+
+      <div class="store-buttons">
+        <!-- Play Store button -->
+        <a href="#" class="store-btn playstore" aria-label="Get it on Play Store">
+          <img src="https://i.pinimg.com/1200x/f6/b1/f6/f6b1f6cab2fd7ff2d77fd69deab00d6b.jpg" alt="Play Store" class="store-logo">
+          <span class="store-text">Play Store</span>
+        </a>
+
+        <!-- Apple button -->
+        <a href="#" class="store-btn applestore" aria-label="Download on Apple">
+          <img src="https://i.pinimg.com/1200x/b6/31/93/b6319334f8952343438b3f14ee1287f3.jpg" alt="Apple Store" class="store-logo">
+          <span class="store-text">Apple</span>
+        </a>
+      </div>
+    </div>
+  </section>.
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <h3>Cities Served</h3>
+        <ul>
+          <li>New York</li>
+          <li>Los Angeles</li>
+          <li>Chicago</li>
+          <li>Houston</li>
+          <li>Miami</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>Email: support@foodie.com</p>
+        <p>Phone: +1 234 567 890</p>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-icons" aria-label="Social media">
+          <span>🌐</span>
+          <span>🐦</span>
+          <span>📷</span>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© 2024 Foodie. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
